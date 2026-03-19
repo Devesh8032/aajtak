@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAJTAK</title>
+</head>
+ 
+<style>
+        body{
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        
+        margin: 0;
+        padding: 0;
+        text-align: center;
+
+    }
+ 
+      
+    form {
+       
+        margin: auto;
+        background-color: aliceblue;
+        padding: 20px;
+        border: 1px solid black;
+        border-radius: 5px;
+        
+
+
+    }
+    .container {
+        width: 750px;
+        
+        
+        margin: 50px auto;
+        padding: 20px;
+       
+    }
+    .header1 {
+        text-align: center;
+
+    }
+    .bnews{
+        background-color: red;
+        color: white;
+        font-size: 20px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding: 10px;
+        border-radius: 150px;
+    }
+    .navbar{
+    
+        color: black;
+        width: fit-content;
+     
+        display:flex;
+        flex-direction: row;
+        width: 100%;
+        height: 100px;
+       
+
+        
+        
+       
+      
+       
+    }
+    .aajtak{
+        
+        
+        height: fit-content;
+        display: flex;
+       margin-left: 40%;
+    }
+    
+</style>
+<body >
+    <div class="navbar">
+ 
+<div class="first" >
+    
+    
+       
+      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQApQMBEQACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAAABwUGAQMEAgj/xABJEAABAgQDBQUEBQgGCwAAAAABAgMABAURBhIhBxMxQVEiYXGBkRShscEVIzJS0RYkQmKCkqLCM2SDo7LhFyUmNUNTY2Vy8PH/xAAbAQEAAgMBAQAAAAAAAAAAAAAAAwQBAgUGB//EADcRAAIBAwIEAQkJAAIDAAAAAAABAgMEEQUhEjFBURMyYXGBkaGxwdEGFBUiIzNC4fBSYiSC8f/aAAwDAQACEQMRAD8AeMAEAEAEAYgDMAEAEAEAEAEAEAEAEAEAEAEAEAEAEAEAEAEAEAYPCAIWZmn/AGpxbSVlDRyjIQdeeb4WgDqE+Q8hsi5VoBYi589PfAG1ufaWV62y8efw+cAdDbiHEBSVZgYA9ggwBmACACACACACACACACACACACACACACAOaff3EupSbFfBIJsCYAV21WomToMvSGMwenlWdSeAbbIJI8VWHkYirT4UdDTrZ1qmewu6fWK1TW93KT8y23a27zlSLdMp090VFVwegnp/FvJJlkouMMWza1S8nTW6kNA4lEuUm3QqQUged4mhVm+W5zbiwoUt5vh9ZZHcWT1Pl0rrmHKnJpRcl0NpeSnxUQNPHXviXxH1RQVrGW1OafuJSn7QKHNuEtVRDeZOjb+ZCkn9vsnnwN42VWLI52daHOJPs1suSwcbWl7XtFHbAHW6bi0bJ55FZwa5nS3XUl1TZbCyBf6tQNx5Extg1eyydLVZknLFTu7uLjPpcRgHch1CxdJvAHq8AZgAgAgAgAgAgAgAgAgAgCGqS97Moby3Qi2vRR0Hp15X7jAyuYjcV1P6bxNNzSFqVLtH2eXJN7oQbZvM3PnHNuJ5key0i18Oks8zdheiLr1al6ek5EKup1Y/RQOPnwHnEVKHiTSOlf3KtLeVXr09I7HXKThOjpKyiVk2RYWFyo/MmOnmFKPZHhIwr31f8qcpP/epEXSsfYfq00JRp9bbjmiQ83lSvuvGsbinN4RZr6PeUIeJKOV5tynbTcBS8u25WqO2GUA3mmEaJSPvpHLvHnEdeDS4olrSrlVJKhU5vk/kLFtlyVWHGHS24OCkKKVD0sRFVVUd+Vi5LbdEpLYoxBKEFM+49bhvrLPqdffEsa7XU59XSovnFerYlpHaDNsI3UxJJCArMFSjhbKT1AVmHwiZXDKFTSlzTa9/wLBJbQ6QtSytx+TK+I3ByoPDQoUTbutEirRfMpS02qvJaZaKZi9qaLZlp+VfCvtgOpOXvAJCrd1o3U4vqVp29Sn5SaJtOIktD86aLYz5e12eN7HtWuLdI2ITvbq8opRSpeRQ45xltpfnAwdTEy1MX3LiF5TZWU3sekAboAIAIAIAIAIA1vLDbalG+gJ04wBRMb1Y0qgTsyy5lmnSWWhe5Cl8D+yi5t4RHVlwxLllQdaso9BQy7ORtKRwAtHJnI+g29PhjsS1Er85h6bXMSAZ3q0ZDvU5tL+IhCrKm8xNbqwpXseCrnC322MYuxbUMStSrU4llAlyo2aBAUTbiO63viSdeVVfmK1rpdGxbdJt8XfpgraVLSoHXxERlpNp4Z9HSaFz+Dm0Tos4/IWdvyJRrHWScqe58/qtUbxun0lt7Sn7JKtSH8PtUuZfl3J515xYYUnMSn06CIbdRUcPmdDV/FlX8aOcY5lvqNFwzmSifkaahS9UBaEpv8ImlTpvmjn07u7WXCcvazhmtneFn1XXTQ2Tp9U6pPuBjT7vT7EsdXvI/wA8+lJkTM7IcOvKu2/UGjyAdSoe9Pzh4EejZL+MVn5UYv1P6kXNbFpJVzLVd9HTO0D8Ix4HnC1V9Yexs55fZjielD/U2JkpA4NkrQk+I1Hugqc1yYlfUKnlw/3uOSuzmMsHMMv1RFMmWnVbkONg3UbXscuQ8BGeKpDmYjStq+fDTTX+85csC1FubalptveJRNtZlN3zJbUCbpB42BBtfkRE0XlZOfWpunNwZeIyRBABABABABAEbVHUgBvOQSbqA+748uUAJ7aXUjPV1mnBQLdPRZwD/mq1PoMo9Yo3VTfCPVaFbfl8RrmV1I0jns9hCOEeHmlLIIEaskXCeQ0EpJUnWNkQVVnkMbAOB6NU6RKVefQ668pa/q89m+ysgG1r8usdG3oQlFTZ5DV9Tr0a8qEMY9G+6GRUpVyapkzKS7oYW60ptLmW+S4te0XGsrB5qEuGak9xeYP2WzOGcRy9T+lW5hloKG73RSo3FuN4ijSw8l6rfeJScMczn26dlzDh/rSvlCtyM6a3xk3tlcdZwcXGVqQtM032kmxHEQr+SNK/f5dPoKpteM5CSTPA1VqVyBze5lFOXrxir+dLKZ3uK0nLglGLfoR7lMe4taSpbM/MuoR9olvMB4m0FOp0ZpUtLLk6aXtQyNlGLKpiVc+iqPNuFhKCjKkJOt/wixQnKTaZyNTtKVCMZU1jOeuStbUK9N1GcmaLMMMpakpnM24m+YjLoD5KivXqtz4X0Ozpen04UFXTeZLl6/6PGzKpKTLzEsTdUm8h5sXIulRspP7yW/UxYoSzlHH1WhwuMl6PZ/Q6mVhxCVA3BF7xYOQbIAIAIAIA8rNheAKxXamiSlJupTQQqXl2yq+llAHsp7ypRAt3xrKXCsslo03UmoLqI5tbkw87MTBu++4p1wnmpRufjHIqSy2z6JY0VCCR0AaRCdQza0Aa3TZCvCMojmSeFsaVOgqaabd3kmk6y6uFibm3QxPSrzp4xyOTfaXb3uW1iff6+Yd3tjlToXtdHdSl55nNLqWm6Qq2gI8dDHVUuKOYngpU3RreHWXJ7i0wbtJr1VxVK0apMSqc7ikO5WylSSAT16iIYVJuWGdO4srdUpThnK8+3wN23kkN4fUOImlEe6Nq3Ih0veqkyc21C+A5kjk+0f4rRmqvykWnNqtsbVDebIlEcTSD/gjHOlg3WFqOf+xVdgy8zlWQrXstn3mIrZfmZ0Na/bpv0/IZ8rU6a/VZmQl321T0ukb5oJ7SQdRf1i0nHOEcGVOagpS5MTW0BH+2FVB5rSf4Exyq/wC6z3+jri0+n6H8WQ2EZsSGJ2EuKyszN5dw9Er0B8jlPlE1CWGjmarQ4oyXrXpX9D9w86F09pvMjM2kJKUnVNuR6GOgeQJSACACACAOOpulMuUosVL7Ivw1gBUbT6qncSlIYUr84ImXknTKgXDYt3m58h3RVuZ4WDuaNbcdTxH0KvI0iozUt7RKyMw8zcjO2gqFxxjnuMpLKR7FXVvQfBUmk+zPDrLsu5u5hpxpdr5XEFJt4GI2mtmXYVIVI8UHleY8Rg3PKxmBBgYaI6Ya3agRG5Wk9xy7HpxUxht6XVciXfIT4KF/xjo2b/JjseM+0dJK6VT/AJLf1bFYdpwkNvLJQAETH5wAO9sg+8GN2sVEQQnxWUn5vmdm34fmdDP9ZX8BCv5JFpP7y9KLFtlTm2fT/c4yf7xMSVfJK1jvWR7oiTN7KGmmxnUqlqQAOZykRrDemS1nw3zb7lL2CE/SFT6blF/UxFQ8pnR1j9iHpfwLNRbN7X68nm5JtKt5CJl+4zlz3tIvz/Uqu0lGXF83p9pDav4bfKOfdfus9noL4rCPpZR50FuYQ4klKr6Eco1pMkv4bcXYfWDaqJ6Uln1uAe1NB3Jl4L4LGbuUF+sdWEuKKZ4K4peFVlDsy1A3jYgMwAQBhRsCTAEFVHw5NAZyhLY1WbgJ45j4hIMYZtFZYiKtUV1utztSWLJecs0n7jY0QPSObWnxM9tplDwaSQ09jk2HqLOShPbYmMwH6qkj5hUT2b/K0cb7Q02q8Z918P6wRW1yRUzVZOeCew80WlK/WSbgeh90RXsXxKR1fsxcLwZ0eqefaUQGKJ6gDwgMmh5AUk+EbJleUfzDa2OSa2MNvTK/szMwSjvSkW+N46VmnwNnjPtHUUrmMF/FfHcqmMa/K0nbA1PzAWpqRl0IcCONykn+cRtUnipkitaEqlo48s9/SRe0/GtMxZLUxqnJeS5LvqWsOJtoQOEa1KilHYksbOdvWXE090Mna8M2zupHvZP94mJ6vks5enr9dL0/ApOyfHUpTZP6HrD+5azZmHlfZTfik9BEFGpw/lkdPULKVfFWlu+q+Yx1VbC1Cl5idbmadLIcOdxTGXM4fBOpMTqUFumcnwrmq1BpvAudn+I26rtJqtWmVpYamWlBveKAypFgkX62HrEUZrxNzpV7eSs1GKy8r5mdpjjbuKVOsrQtCpduykKBHOKd1+4ej+z2VZYfd/IpVQRnaJHERDF4OlcwUosvGzKpqNPUyL7yQeDgsRq0v7encU/xx06D5o8NqtLEoz9Xs/ocbSgptKkm4IuIsHIPcAEAa3lEIOW2bkD1gBebSakqn0KbQgpE1NueyIUL8wFOEeCdPOIq0uGJ0NOoeLXXmFSy3ZIAFtOEcqTPe0aeIliwRXvyexA086SJR9O6f52F9D5GJKFVQnl8ijq1g7q3aj5S3X0HLWaZKYgpK5SYOZp1IU24nik8lCOlUhGpHDPE2l1UtKyqQ5r/ADQnq7hOr0R1YdlXH5cHszDKcwI7wNQfGOXUoTg+Wx72y1e2uorEsS7Pb/6QBcSCRex4EGIjp52yT2HcJ1OvzCQGHGJO/wBZMOJyi36t+JielQlUfmORqGq0bWOzzLol8/MOCdmqfhagFxQDUrKt5UITxJtoB3mOntTh6Dw0VVu6++7k9xF4d3eI9oUu7WGm30TjylvNqHZ+ybDy0ilGXFNZPTXFJUbWXB0W3tG4vZxhF3UUlpJ6tuKHwMXPCizzcL+vBpplgrNJk61S3abUEKclXcudKVFJNiCNR3gRtKKksMgpVZUp8ceZUHNkmFF/YZm2+V0zB+d408GJaWpVvMcjuxrD6/6OdqSP7RBt/DGvgRzzJvxaq1hxXv8Aqc52MU1H9DV5xI5BSEn8I1lbJ9SalrM6f8Pee/8ARPu0AM1cafel7fBUROz8/uL8PtM1t4Xv/o5ndlU+oKAqksQdNWlfjGPucu5K/tNTksOm/avoQ8nQpjBGK6fJVCYZfZqyVsgoCgAbjLf9spiWEXSkkznXFaN7RnKKxjcb1BfD1ObFlAtjIc1uI8NItHCJKACAIufmWEvhD5shtBd0PPgPn7oATe0acXM4hZklLzJkGAlYv/xl9pZ96R5RRupb4PVaHbrh4+5AoTYRz2z10IrAONhSSIG+MPJa8GY5maElMjUEqfkRokg9pod3Ud0WqF04bS5Hn9W0GN0/Fo7TfNdH/fxGtS8QUmrMhclOtLvxQTZQ7iDHRhUhPyWeMuLOvbvhqwa/3c7S3L3zFDV+thGcLsQeI+WSJrmK6NQ2SqcnGy5+iy2cylHpYRrOrCHNlq2sbi5f6cdu/T2iaxhimcxPOBTw3Mm0SWWAeH6yup+EUKtVzfmPV2WnwtYYW8nzfyXmK2iSn3CXJOWmV9FtNqPvEaxTZZqTjF44kjclGImlABFVSO5LgjZ8WNispUXJcWPcPbG777GApx+WecaeTLoKXEKKVA3TrcReqvFNtHmLGMZXkU1lZYkkYtxM2OzWZ7Tq8oxSVSXc9NK0t3zpx9h1S2Mcav3EnPz7+XjkRnt46Ruqk31K9S1tI84L2k1hDG+KJnFMhT6rOu7px0JcacaCSdPC8bwqT4kmyrc2Vu7ec4R3Szs2XLatiOrYcFLdpLyW0vF1LoUgKvbKR84lrzcMYKOl21K4clNZxjqUmW2o4nOhVJqH6zX+cVfvM0duOhW0+j9pD4wxRU8QPSDs6lhDsmVFpbKSPtFPHXllEPGdTmJadStYvgbw+eRxYPqjc2W3UlCW51hMy2lKuBP2wRyOa4/ZjoReVk8pWp+HNwfQt0ZIggCvOrdcqywPsXbQrXgONx01vAzgQ702qo1Gbn13Kpl9buvQk2HkLDyjk1nln0HTaKp01E3iKx2kEDJ5UhKxqPMRgcjVuVpVmbUUnkRAy+FrDNhfn8uUzb2XpvD+Mb8Uu5XdChzUFn0I0FkA5j2ldTGUzSazsX/ZhhWUqYXV6i2HWmnChhlQGQqHFRHdyi9a01LMmeW1y+nRat6bw3u/oXytYtoOHnky8/NpbdIvum0FRA7wOEWp1YQ2bODb2FzdLipxyu+UviRydpeFTxn3B4sL/CNPvFLv7n9Cx+C33/D3x+p1Y+cQ/gOpuNm7a5YLSeo0IjatvTZDYLhu4J9xP4Ew4rFVWLS8yJFiyn3Bx7kjvMU6dPjlg9DfXStqXEub2Q55qoYewbItMuLl5Bk/YbQjtK77AXPjF1yhTW+x5uFK5vJtxXE/96jMm/h7FYampVcvNOSywtDiRZxpXHxEZThPdGKlO4tcwnlZ9j+R3VWjU6qOyzlRlkP+zKK20uapBPMjgYy4p8yKlWqUsqm8ZOB2uYW3pknZ2mFV8haJSRfhbpGjnSzjKJ4215w+Ioyx6ynbRMAyr1NdqlAaS2tpJW5LtDsOJGpKRyPcOMRVKCX5oHSstVqT/QuHlPk3zz5yN2XVhpujFL9j9HvWvmtZty5HdbMF6frCJKDysFXU6TVRT7/FDjSbpBvfviY5ZmAKuVj6bU2d4D2bEnsnonpxUT10g+RmPMQ1P0YQDxAF449TmfSLLyUd0QHUQQMhAHqBgIA1OjsGMmjW42dkUy27hpcuD22H1ZvBWv4x07N5p4854X7S0nG8UujSFrjlhRxhVvaLlzf8zysLe60Vq37jydvTmnaU+HsVp5sJctaIsl9R3Q/MU67MZs/9tSf4RHTe9L1HhKW19/7P4sg9hbaPyanXNN4qcKT4BCbfExrbcmWtaf6sF5vmxbY6mn5/FVTfeWolEwtpAJPZShRSAPS/iYqVJNybZ3rKlGFtBLsmbdndUfpuKpFTS1BLjgaWkHRSTy+cZpPhqLBpf01Vs5p81uvUNraxUpiQwotEqtSFzLgZK0mxCdSdfK0WriXDDY8/o1CNa5/N0WRAklB58Yocz17k4PI4NjVdfmkTNHmlqcbaQFs5jfKL2KfCLlrN7xZ5zXLeEXGvDbOz9JXpJtugbTanSUZUsTa1NNpPAKWA42P3rDzjMHw1MEdZOvZqfbf5McWH5tM5TWloKrJ7BCjc6afC0WjhknAFVqW9l6qpwFsNhOYpWbXUDpYnS9uEZC5idxFJfRuI5+WAs2Xi61pbsL7Qt3akeUcq4jiTPd6RX8SjFvn8zQk3EVD0EXlBA3CAPUDAQB5cF0kQMMtOyipex4iXJqP1c23ltf8ASGo+cW7OWJ47nnPtNb+JbKqucX7n/kdu2Cl7mpytUQLImEbpzT9JPA+nwiW7jhqRR+z9fipSovpuvQ/7+ItJj+lip3PRpch8Vy7my+Zvzpf8sdR/teo8DTX/AJ+P+z+JSNiFZRLTM1SXlhPtH1jVzxUBqPSIraay4nT1q2k6Uay6bP5e86NpOBKk/U3anRZYzLMwoLdZbtmQvmQOYMYrUW5cUTOm6nTVJUqrw1y9Bx7NsCVVNdZqNVlVyrEsvOEuiylq5C3S8YpUZcWX0M6jqNLwHSpPLl7kW/bCgfks2s8ETKPfcRJdLMCnoTxcv0MRy2lOr+qQpRJ0ypJijFHq6ritmNzY7h2cp4mapPMrZDqAhlCxYkcSbekXbam1mTPL61eU6nDSpvOOfpKLj+d3uO5+flVWKJhGRaerYSL+qYilLNR4OhRt+CzpqS5p59Y2MI1RL82kpcG5nG0uso+7cAkDu19xi8nlZPLVIOE3F9C5xk0IDE0i282h11KS39lwK4Ze/wAoAX2NqQuqy3t0tLu+2yilJUhWqnW+JsediSf3hrEFelxrK5nX0m98Crwy5P3MozDwWAQbg8I5Uo4PeUKqZujQtJ5CBkzAwZgDBgYZimzaqfW5SbbNi06lXv1jenLhkmireUlXt5031TX0944doKJOr4UmUNzDCnmLPtgOC908fcSPOOpccMqfM8FpLqUbuLcXh7P1/QRUzo7rxjmHu8ch3zs/JubOnpcTTBeNNKd3vBmvl4WjqOUfC9R4WnSn+I54Xji7ecSMv7RJPofllrQ42oKStJsQesc1N8z2cqcJJxaynzTGnQNqrQlktV2VdS4kAb5pNwrxHIxep3XSZ5e60Galm3lldnzXyN9V2tU1CN3R5Z199WgceGRCO88zG0rqKWxXo6JXk/1Hhe017TMR0mrYOUxJVGXfmS40rdNq1741rVIShhM30y0uKVypTg0sdmRGyatUqjy9QFWmmpfeKQW94L3sDe3qIjtqkYp8TLmtWtavKm6UW9nnHpJ3FO0eWMquVoG8W6sFJmVJKQ2DzSDxPSNqt0sYjzItP0Ko5qdztFdOv9CmnxdN9SRxJipTeGeju4qUGkXjAdRUaU2UuhKpN3tKIv2NVW9SfSOpReY4PD6hH9bi7/LZjnYcDrSHEnRQBiQomX20PNKbcF0qFjAFXek35aZbli7kaCiUrVcgjU//ADUWtp0gCl4owWHnnJqjrabmwr62VP1aXFfeSTwv6HuNxFWtbqW8eZ3NO1eVHEKvLv2KO8l+TeLE6w5Lvg2KHBY/5xQnSaeGeut72FSOYvKMh0RHwl1VkzO8HWMcLM+KgLo6iM8JjxongvDhcRnhZo68TU44hWlo2USvOsn1NQU0n7g8hGzjkjjWSMLmGSNVoPnBRNZ1lgw2pGm7Rm70i8bcD7Ef3mMebN2V9WiWHj4NqPyjPhy7EbvaS/kvaj0mSqDhsiQmzf8A6CvwjZUpdiCWoUF/Je09ppNVVqmmTZ/sSPjGfBk+hC9Stus0bhQa2vhTXPNaB/NGfu8+werW+PK+P0NreGq2q15VtAJsCp9v5Ext93kR/i9BdX7DrbwfXVKy7uWB423pv6ARj7rMfjtFdGbVYHqzyO29LoB52WR/hjeNq+5Xqa7CS2iyXwhhWdoE3MTEzOMPSy2rOtt3Taxve546XH7UWoQ4Ti3Nwq3TA0cOuqMhuXDdxpRSfXpyjcqEtAGmZYRMIyODw7oAhZiUfk85bQHUEaBRI8r62FuFhp01gDimJWQnWwipS7bjP6TbjYWlHuNuHHSMOKfM3hUnB5i8MhJjBmG3plKUsblDiSptbcytIIHqOYiJ29N9C9DVbuKxxe3BzfkNh9skOpmLkXQkzSrrHcAnWMfdqfYkes3b/l7ke0YMoIGUSa1PAgFCn1kC+vG4+EZVCn2NHq12/wCfuRv/ACToKN2RTELTxUVBV/TOb28Iz4NPsRvUblry2e04coaF/wC5pUtngCygqHDje+mvujZU4LoRSvK8uc37T21RKU20rd0unJcHBaJdsKA/8Qgn3xngj2NXc1X/ACftZ0qkWk7vcyiGwBru2rgnvsjT1jPCiPjb5/FnoU96y8jBzEaaKsPQi8ZMcRhVNmbNqbae7KtQpJOYWPE5utr+FoGMmTRZsrUUS6sqraltPThrw4+6MjiZlvD09Zu7IIQQQlWTiOZNuPP5xgzxyOpqgTYcKyLFQAVd83NvC0NhxPue0YcmcrYU8m7ZuntLsPHta8YGOJm0YbJvnW1Y6m6M1z5+MDBtRhtsAXcbuBa4ZTe1rfDSAN6aGgZvzlfa4hKQP/eUAb5alNy2bdPOgqtmuq97eMASEAEAYIB4iANTksy4bqbF4A0mnSxvdB15ZiIAz9Hy19W789Tf4wB6EjLDgygeCQIA9iVYtbdI9IAyJdkcGkekAet039xPpAGQhA4JHpAGbDpABYQAWHSAMwAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQAQB//Z" >
+       
+    
+   
+    </div>
+    <div class="aajtak" style="margin-bottom: 100px;">
+          <p style="text-align: center; font-size: 50px;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">AAJTAK</p>
+    </div>
+    </div>
+    <hr>
+        
+      <div class="breaking">
+        <h1 style="color: red;font-size: 40px;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;text-decoration: underline;">Breaking News</h1>
+        <div class="bnews">
+        <p> By-elections: List of BJP candidates released in Goa-Nagaland-Tripura-Karnataka</p>
+        
+    
+    <div class="bnews">
+        <p><div class="bnews">
+        <p>Qatar had nothing to do with the attack: Donald Trump </p></div></p></div>
+        </div>
+        
+      </div>
+       <h1 style="font-size: 30px;text-decoration: underline;">International News</h1>
+      <h1 style="color: black;font-size: 45px;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;text-decoration: underline;"> At least 20 dead after magnitude-6.3 earthquake hits Afghanistan</h1>
+      <img src="https://ichef.bbci.co.uk/news/1024/cpsprodpb/ad78/live/d841a420-b88f-11f0-bff7-1f4f269bf265.jpg.webp ">
+      <pre style="font-size: 20px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">At least 20 people have died after an earthquake struck northern Afghanistan, local authorities say, with the toll expected to rise as rescue efforts continue.
+
+Hundreds have also been left injured, local officials told the BBC.
+
+The earthquake struck near Mazar-e-Sharif, one of the country's largest cities that is home to about 500,000 people, at around 01:00 local time on Monday, (20:30 GMT on Sunday).
+
+It had a magnitude of 6.3 and a depth of 28km (17 miles), according to the US Geological Survey, and was marked at the orange alert level, which indicates "significant casualties" are likely.
+More than 530 people have been injured, according to the Taliban government health ministry.
+
+Provincial officials earlier told the BBC that casualties were likely to rise as rescue efforts continued.
+<img src= style="height: 550px;width: 900px;">
+
+Haji Zaid, a Taliban spokesman in Balkh province wrote earlier on X that "many people are injured" in the Sholgara district, south of Mazar-e- Sharif.
+
+
+He said they had received "reports of minor injuries and superficial damages from all districts of the province".
+
+
+"Most of the injuries were caused by people falling from tall buildings," he wrote.
+Many of Mazar-e Sharif's residents rushed to the streets when the quake struck, as they feared their houses would collapse, AFP news agency reported.
+
+
+The quake led to a power outage across the country including in the capital city Kabul, after electricity lines from Uzbekistan and Tajikistan - major suppliers of power to Afghanistan - were damaged.
+The Taliban spokesman in Balkh also posted a video on X appearing to show debris strewn across the ground at the Blue Mosque in Mazar-e-Sharif, revered by Shia Muslims.
+
+
+The mosque, built in the 15th century, is believed to house the tomb of the first Shia Imam, the son-in-law and cousin of Prophet Mohamad. It is now a site where pilgrims gather to pray and celebrate religious events.
+Khalid Zadran, a Taliban spokesman for the police in Kabul, wrote on X that police are "closely monitoring the situation".
+
+
+
+Numerous fatalities were also reported in Samangan, a mountainous province near Mazar-e-Sharif, according to its spokesman.
+The quake on Monday comes after a 6.0 magnitude earthquake struck Afghanistan's mountainous eastern region in late August, killing more than 1,100 people.
+
+
+
+That earthquake was especially deadly as the rural houses in the region were typically made of mud and timber. Residents were trapped when their houses collapsed during the quake.
+Afghanistan is very prone to earthquakes because of its location on top of a number of fault lines where the Indian and Eurasian tectonic plates meet.
+Poor communication networks and infrastructure - buildings there are not earthquake-resistant, for example - have often hampered rescue efforts following disasters like this.
+      
+      </pre>
+      <hr><hr>
+       <pre><h1 style="color: black;font-size: 45px;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;text-decoration: underline;">Trump says he doubts US will go to war with Venezuela </h1>
+     <img src="https://ichef.bbci.co.uk/news/1024/cpsprodpb/0a97/live/6d1b4630-b86f-11f0-b2a1-6f537f66f9aa.jpg.webp">
+     <pre style="font-size: 20px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+     Donald Trump has played down the possibility of a US war with Venezuela, but suggested Nicolás Maduro's days as the country's president are numbered.
+
+Asked if the US was going to war against Venezuela, the US president told CBS' 60 Minutes: "I doubt it. I don't think so. But they've been treating us very badly."
+
+His comments come as the US continues to launch strikes on alleged drug-smuggling boats in the Caribbean. The Trump administration says the strikes are necessary to stem the flow of drugs into the US.
+
+Trump rejected suggestions that the US action was not about stopping narcotics, but aimed at ousting Maduro, a long-time Trump opponent, saying it was about "many things".
+
+
+
+
+At least 64 people have been killed by US strikes in the Caribbean and eastern Pacific since early September, CBS News - the BBC's US news partner - reported.
+
+Speaking from his Mar-a-Lago residence in Florida, Trump said: "Every single boat that you see that's shot down kills 25,000 on drugs and destroys families all over our country."
+
+Pushed on whether the US was planning any strikes on land, Trump refused to rule it out, saying: "I wouldn't be inclined to say that I would do that... I'm not gonna tell you what I'm gonna do with Venezuela, if I was gonna do it or if I wasn't going to do it."
+Trump's comments come as the US continues to ramp up pressure on Maduro, who has been in power since 2013. The US has imposed sanctions on the Venezuelan government and its officials, and has recognised opposition leader Juan Guaidó as the country's legitimate president.
+</body>
+
+<footer>
+    <hr>
+
+    <div class="footer">
+
+
+        <span style="text-align: center;">© 2026 <a href="https://flowbite.com/" class="hover:underline">AAJTAK</a>. All Rights Reserved.
+    </span>
+    </div>
+</footer>
+
+</html>
